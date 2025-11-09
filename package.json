@@ -1,0 +1,30 @@
+{
+  "name": "canvcass",
+  "version": "1.0.0",
+  "description": "High-level Napi-RS Canvas Wrapper for flexibility and productivity.",
+  "keywords": [
+    "canvas",
+    "node-canvas",
+    "npm-canvas",
+    "canva",
+    "bitmap"
+  ],
+  "license": "MIT",
+  "author": "Liane Cagara",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "scripts": {
+    "build": "tsup"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.81"
+  }
+}
